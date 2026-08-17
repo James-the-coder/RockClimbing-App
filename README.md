@@ -1,5 +1,8 @@
 # RockClimbing-App
-A level coursework
+An app to help users find climbs across the UK, track the ones they've already done, and suggest new climbs they might like.
+It gives weather information at each crag to help the user decide where to climb.
+
+
 welcome page is the temporary home page for now "Welcome.js"
 "CragFinder.js" will be used to search for climbs across the country
 "Login.js" is used for loggin in
