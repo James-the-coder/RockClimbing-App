@@ -1,7 +1,7 @@
 # RockClimbing-App
 This is an app to help users find climbing spots across the UK, track the climbs they have already completed, and suggest new climbs they might like.
 It also provides weather information at each crag to help the user decide if they want to climb there.
-The user can search climbs by difficulty, location, and type (top rope, lead, boulder, etc).
+The user can search climbs by difficulty and location.
 
 welcome page is the temporary home page for now "Welcome.js"
 "CragFinder.js" will be used to search for climbs across the country
